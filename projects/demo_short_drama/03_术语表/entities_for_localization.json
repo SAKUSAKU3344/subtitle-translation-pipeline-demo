@@ -1,0 +1,27 @@
+[
+  {
+    "Entity": "苏晚",
+    "Description": "类型: 人名；备注: 女主角；被公司内部甩锅；日语版改为自然日本姓名",
+    "ExistingTranslation": "七瀬葵"
+  },
+  {
+    "Entity": "顾总",
+    "Description": "类型: 称呼；备注: 男主/上司称呼；保留权力距离和压迫感",
+    "ExistingTranslation": "黒沢社長"
+  },
+  {
+    "Entity": "星河传媒",
+    "Description": "类型: 组织名；备注: 娱乐传媒公司；转换为日本语境下自然成立的公司名",
+    "ExistingTranslation": "星川エンタメ"
+  },
+  {
+    "Entity": "五十万",
+    "Description": "类型: 金额；备注: 按 1 人民币 = 20 日元换算；保留债务压迫感",
+    "ExistingTranslation": "一千万円"
+  },
+  {
+    "Entity": "新剧发布会",
+    "Description": "类型: 活动名；备注: 短剧/影视行业语境",
+    "ExistingTranslation": "新作ドラマ発表会"
+  }
+]

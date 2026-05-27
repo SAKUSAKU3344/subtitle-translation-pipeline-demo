@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-pipeline-agent"
+version = "0.1.0"
+description = "Codex-facing subtitle workflow without external AI API dependencies"
+requires-python = ">=3.13"
+dependencies = ["subtitle-pipeline-core==0.1.0"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+subtitle-pipeline-codex = "subtitle_pipeline_agent.cli:main"

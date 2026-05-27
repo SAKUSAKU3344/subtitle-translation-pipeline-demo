@@ -1,0 +1,27 @@
+{
+  "project_name": "demo_short_drama",
+  "source_language": "auto",
+  "target_language": "ja-JP",
+  "style": "短剧字幕，口语自然，本地化但不改剧情信息",
+  "currency_localization": {
+    "enabled": true,
+    "source_currency": "CNY",
+    "target_currency": "JPY",
+    "rate": 20
+  },
+  "ai": {
+    "enabled": false,
+    "provider": "openai",
+    "base_url": "https://api.openai.com/v1",
+    "chat_path": "/chat/completions",
+    "models_path": "/models",
+    "api_key_env_var": "OPENAI_API_KEY",
+    "auth_header_name": "Authorization",
+    "auth_prefix": "Bearer ",
+    "localization_model": "gpt-5.4-mini",
+    "translation_model": "gpt-5.5",
+    "temperature": 0.2,
+    "max_completion_tokens": 12000
+  },
+  "notes": "把参考视频放入 00_视频参考，SRT/ASS 放入 00_原始字幕_srt_ass，然后依次运行 extract / merge / localize-input / apply-localization / replace / split / check。"
+}
